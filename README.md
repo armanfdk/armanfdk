@@ -1,34 +1,127 @@
-<div style="background: linear-gradient(135deg, #1e1e1e 0%, #2a2a2a 100%); padding: 40px 20px; border-radius: 20px; border: 1px solid rgba(227, 113, 107, 0.2); box-shadow: 0 10px 30px rgba(0,0,0,0.5); font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #e5e7eb;">
-
-<!-- Header Section -->
 <div align="center">
-  
-  <h1 style="color: #ffffff; font-size: 2.5em; margin-bottom: 0;">Hi, I'm <span style="color: #e3716b;">Arman</span> 👋</h1>
-  <h3 style="color: #9ca3af; font-weight: 400; margin-top: 5px;">Front-End Developer in Progress</h3>
-  <p style="font-style: italic; color: #6b7280;">Turning curiosity into code, one line at a time.</p>
 
-  <br>
+# Hi, I'm Arman 👋
 
-  <!-- Animated Badges -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" style="margin: 0 5px;" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" style="margin: 0 5px;" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" style="margin: 0 5px;" /></a>
+### Front-End Developer in Progress
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E3716B&center=true&vCenter=true&width=650&lines=Turning+curiosity+into+code%2C+one+line+at+a+time.;HTML+%7C+CSS+%7C+Tailwind+CSS;Learning+JavaScript+%E2%86%92+React+%E2%86%92+Next.js;Learn.+Build.+Improve.+Repeat." alt="Typing SVG" />
+
+[![Profile Views](https://komarev.com/ghpvc/?username=armanfdk&label=Profile%20Views&color=e3716b&style=for-the-badge)](https://github.com/armanfdk)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/armanfdk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arman-fadakar/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/armanfrs)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+
 </div>
 
-<br>
+---
 
-<!-- About Me Section (Glassmorphism Card) -->
-<div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 15px; padding: 25px; margin-bottom: 25px; backdrop-filter: blur(10px);">
-  <h2 style="color: #ffffff; border-bottom: 2px solid #e3716b; display: inline-block; padding-bottom: 5px; margin-top: 0;">👨‍💻 About Me</h2>
-  <p style="line-height: 1.6; color: #d1d5db;">
-    I'm <b>Arman</b>, a 31-year-old aspiring front-end developer with a growing passion for building things for the web. Right now, I'm focused on strengthening my foundations in <b>CSS</b>, <b>JavaScript</b>, and <b>Tailwind CSS</b>. What started as learning has quickly become something I genuinely enjoy — especially the mix of creativity, problem-solving, and technology that comes with front-end development.
-  </p>
+## 👨‍💻 About Me
+
+I'm **Arman**, a 31-year-old aspiring front-end developer with a growing passion for building things for the web.
+
+I've built a solid foundation in **HTML**, **CSS**, and **Tailwind CSS**, and I'm currently diving into **JavaScript**. What started as learning has quickly become something I genuinely enjoy — especially the mix of creativity, problem-solving, and technology that comes with front-end development.
+
+My next goals are **React** and **Next.js**, followed by more advanced front-end topics. I believe in learning by building, improving through practice, and enjoying the process one line of code at a time.
+
+> Learn. Build. Improve. Repeat. 🌙
+
+---
+
+## 🛠️ Tech Stack
+
+### Comfortable with
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+### Currently learning
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+### Next up
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+</p>
+
+---
+
+## 🎯 Current Focus
 
 ```javascript
 const arman = {
   role: "Front-End Developer in Progress",
-  currentlyLearning: ["CSS", "JavaScript", "Tailwind CSS"],
+  age: 31,
+  known: ["HTML", "CSS", "Tailwind CSS"],
+  currentlyLearning: "JavaScript",
+  nextGoals: ["React", "Next.js", "Advanced Front-End Topics"],
   interests: ["Web Development", "UI/UX Design", "Clean Code"],
   mindset: "Learn. Build. Improve. Repeat.",
   theme: "Dark Mode Enthusiast 🌙"
 };
+```
+
+---
+
+## 🗺️ Learning Roadmap
+
+- [x] HTML5
+- [x] CSS3
+- [x] Tailwind CSS
+- [ ] JavaScript — in progress 🚧
+- [ ] React — next goal ⏳
+- [ ] Next.js — next goal ⏳
+- [ ] Advanced front-end topics — future goal 🚀
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=armanfdk&show_icons=true&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&icon_color=E3716B&text_color=E5E7EB" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=armanfdk&layout=compact&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&text_color=E5E7EB" alt="Top Languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=armanfdk&theme=radical&hide_border=true&background=1E1E1E&ring=E3716B&fire=E3716B&currStreakLabel=E3716B" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/armanfdk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/arman-fadakar/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/armanfrs">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+### “Learn. Build. Improve. Repeat.”
+
+Made with ❤️ and lots of ☕ by **Arman**
+
+</div>
