@@ -87,9 +87,9 @@ const arman = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=armanfdk&show_icons=true&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&icon_color=E3716B&text_color=E5E7EB" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=armanfdk&show_icons=true&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&icon_color=E3716B&text_color=E5E7EB" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=armanfdk&layout=compact&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&text_color=E5E7EB" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=armanfdk&layout=compact&theme=radical&hide_border=true&bg_color=1E1E1E&title_color=E3716B&text_color=E5E7EB" alt="Top Languages" />
 
 <br>
 
