@@ -122,6 +122,6 @@ const arman = {
 
 ### “Learn. Build. Improve. Repeat.”
 
-Made with ❤️ and lots of ☕ by **Arman**
+Made with ❤️ by **Arman**
 
 </div>
