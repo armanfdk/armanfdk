@@ -46,7 +46,6 @@ I enjoy writing code, understanding how things work behind the scenes, solving p
 
 - ⚡ Deepening my understanding of JavaScript, including ES6+, DOM manipulation, and asynchronous programming.
 - 🧠 Strengthening my problem-solving skills through JavaScript challenges and practical exercises.
-- ⚛️ Learning React, focusing on components, props, state, hooks, and component-based architecture.
 - 🔗 Understanding how JavaScript and React work together to build dynamic and interactive web applications.
 - 💻 Building real-world projects to strengthen my skills and gain hands-on development experience.
 - 🚀 Preparing to explore Next.js and more advanced front-end development concepts.
