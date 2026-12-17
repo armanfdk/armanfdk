@@ -38,17 +38,18 @@ Hey! I'm **Arman**, an aspiring Front-End Developer passionate about building mo
 
 My journey into web development started with curiosity about how websites work and gradually grew into a genuine passion for programming and problem-solving.
 
-I have built a foundation in **HTML5, CSS3, and Tailwind CSS**, and I'm currently focusing on strengthening my JavaScript skills while exploring the React ecosystem.
+I have built a foundation in **HTML5, CSS3, and Tailwind CSS**, and I'm currently focusing on deepening my JavaScript knowledge and moving towards React.
 
 I enjoy writing code, understanding how things work behind the scenes, solving programming challenges, and turning what I learn into practical projects.
 
 ### What I'm Working Towards
 
-- 🧱 Strengthening my foundations in HTML, CSS, and modern JavaScript.
-- ⚡ Improving my ability to build responsive and well-structured websites.
-- ⚛️ Learning React and understanding component-based development.
-- 🚀 Exploring Next.js and modern front-end development workflows.
-- 💻 Building practical projects and improving my coding skills through experience.
+- ⚡ Deepening my understanding of JavaScript, including ES6+, DOM manipulation, and asynchronous programming.
+- 🧠 Strengthening my problem-solving skills through JavaScript challenges and practical exercises.
+- ⚛️ Learning React, focusing on components, props, state, hooks, and component-based architecture.
+- 🔗 Understanding how JavaScript and React work together to build dynamic and interactive web applications.
+- 💻 Building real-world projects to strengthen my skills and gain hands-on development experience.
+- 🚀 Preparing to explore Next.js and more advanced front-end development concepts.
 
 > **Learn. Build. Improve. Repeat.**
 
@@ -112,7 +113,7 @@ My goal is to gradually move from front-end fundamentals to building complete, m
 | CSS3 | Flexbox, Grid & Responsive Design | 🟢 Foundation |
 | Tailwind CSS | Utility Classes & Customization | 🟢 Foundation |
 | JavaScript | ES6+, DOM & Asynchronous JavaScript | 🟡 Learning |
-| React | Components, Props, State & Hooks | 🟡 Exploring |
+| React | Components, Props, State & Hooks | 🟡 Learning |
 | Next.js | Routing, Rendering & Full-Stack Concepts | ⚪ Upcoming |
 | TypeScript | Type Safety & Maintainable Code | ⚪ Upcoming |
 
