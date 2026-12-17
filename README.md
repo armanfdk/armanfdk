@@ -118,22 +118,6 @@ My goal is to gradually move from front-end fundamentals to building complete, m
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=armanfdk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2196F3&icon_color=0969DA&text_color=C9D1D9&rank_icon=github" alt="Arman's GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=armanfdk&layout=compact&hide_border=true&bg_color=0D1117&title_color=2196F3&text_color=C9D1D9" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=armanfdk&hide_border=true&background=0D1117&ring=2196F3&fire=0969DA&currStreakLabel=2196F3&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
-
 ## 💡 My Development Mindset
 
 - 💻 **Clean Code:** Writing readable, organized, and maintainable code.
